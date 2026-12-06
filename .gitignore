@@ -1,0 +1,6 @@
+__pycache__/
+artifacts/
+.env
+
+/datasets/
+/models/

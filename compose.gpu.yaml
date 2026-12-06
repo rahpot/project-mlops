@@ -1,0 +1,5 @@
+services:
+  encoder:
+    build:
+      target: encoder-gpu
+    gpus: all
